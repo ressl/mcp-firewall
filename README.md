@@ -1,4 +1,8 @@
 # 🛡️ mcp-firewall
+<!-- ressl-badges -->
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3776AB)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 [![CI](https://github.com/ressl/mcp-firewall/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/mcp-firewall/actions/workflows/ci.yml)
 
