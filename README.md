@@ -1,42 +1,38 @@
-# 🛡️ mcp-firewall
-<!-- ressl-badges -->
+# MCP Firewall
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3776AB)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 [![CI](https://github.com/ressl/mcp-firewall/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/mcp-firewall/actions/workflows/ci.yml)
 
-**The open-source security gateway for AI agents.**
+MCP Firewall is a Python gateway between an AI agent and a
+[Model Context Protocol](https://modelcontextprotocol.io/) server.
+You can decide which tools a client may use, require a person to approve
+a call and keep an audit record of the decision.
 
-mcp-firewall sits between your MCP client and server, intercepting every tool call with enterprise-grade policy enforcement, real-time threat detection, and compliance-ready audit logging.
+For example, a team can allow a documentation search while asking for
+approval before a tool changes a file. Review the policy for each server
+and test it with disposable data before relying on it.
 
-```
-AI Agent ←→ mcp-firewall ←→ MCP Server
-               ↕
-         Policy Engine
-         Audit Trail
-         Threat Feed
-```
+[Quick start](#quick-start) · [Policies](docs/policies.md) · [Architecture](ARCHITECTURE.md) · [Release guide](docs/releases.md)
 
-## Why
-
-AI agents can now execute tools — read files, run commands, query databases, make HTTP requests. Without guardrails, a single prompt injection can exfiltrate your credentials, execute arbitrary code, and chain tools for privilege escalation.
-
-mcp-firewall is the WAF for AI agents.
+[Agent guide](https://github.com/ressl/mcp-firewall/blob/main/AGENTS.md) · [Documentation index](https://ressl.github.io/mcp-firewall/llms.txt)
 
 ## Quick Start
 
-The reviewed integration is available as the [v0.2.0a1 GitHub prerelease](https://github.com/ressl/mcp-firewall/releases/tag/v0.2.0a1). Download and verify its wheel as described in [release instructions](docs/releases.md); this prerelease is not published to PyPI. See the [changelog](CHANGELOG.md) for changes and experimental recovery limits.
+The [v0.2.0a1 release](https://github.com/ressl/mcp-firewall/releases/tag/v0.2.0a1)
+is an **alpha**. To try that version, download the wheel and checksums
+from the release page. Follow the [verification and installation instructions](docs/releases.md)
+in a fresh Python 3.11+ environment. The prerelease is distributed on GitHub.
 
-```bash
-pip install mcp-firewall
+Once installed, work in a new directory and inspect the generated policy.
 
-# Wrap any MCP server with zero config
-mcp-firewall wrap -- npx @modelcontextprotocol/server-filesystem /tmp
-
-# Generate a starter policy
+```sh
+mcp-firewall --help
 mcp-firewall init
 ```
+
+See [client integration](#integration) for configuration examples and
+[desktop approvals](docs/desktop-approvals.md) for review workflows.
 
 ## Features
 
@@ -276,15 +272,12 @@ Commercial licensing available for organizations that cannot use AGPL. Contact r
 
 Built by [Robert Ressl](https://linkedin.com/in/robertressl) — Associate Director Offensive Security at Kyndryl. CISSP, OSEP, OSCP, CRTO. After 100+ penetration tests and red team engagements across banking, insurance, and critical infrastructure, I saw the gap: AI agents are the new attack surface, and MCP is the protocol everyone uses but nobody secures.
 
-mcp-firewall is the firewall that MCP needs.
-
 ---
-
-<!-- ressl-footer -->
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 **Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
 
-If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+## Support the project
 
+If this helped you, [star the repository](https://github.com/ressl/mcp-firewall) to help others find it.
+You can also support ongoing work through [GitHub Sponsors](https://github.com/sponsors/ressl)
+or [Buy Me a Coffee](https://buymeacoffee.com/ressl). Both are optional.

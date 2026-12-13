@@ -1,0 +1,15 @@
+# MCP Firewall
+
+> A Python gateway for Model Context Protocol tool policies, human approvals and audit records.
+
+## Documentation
+
+- [README](https://raw.githubusercontent.com/ressl/mcp-firewall/main/README.md): What the project does and how to get started.
+- [Agent guide](https://raw.githubusercontent.com/ressl/mcp-firewall/main/AGENTS.md): Repository layout, constraints and verification steps.
+- [Architecture](https://raw.githubusercontent.com/ressl/mcp-firewall/main/ARCHITECTURE.md): Project structure and components.
+- [Policies](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/policies.md): How to read policy configuration.
+- [Releases](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/releases.md): Distribution and compatibility.
+- [Contributing](https://raw.githubusercontent.com/ressl/mcp-firewall/main/CONTRIBUTING.md): Development environment and style checks.
+- [Accessibility](https://raw.githubusercontent.com/ressl/mcp-firewall/main/ACCESSIBILITY.md): Current limitations and how to report a barrier.
+- [Security policy](https://raw.githubusercontent.com/ressl/mcp-firewall/main/SECURITY.md): How to report a concern privately.
+- [Licence](https://raw.githubusercontent.com/ressl/mcp-firewall/main/LICENSE): Licence text for this project.
