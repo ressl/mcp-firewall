@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+- name: Report a security concern privately
+  url: https://github.com/ressl/mcp-firewall/security/policy
+  about: Use the private contact listed in the security policy. Keep confidential information out of public issues.

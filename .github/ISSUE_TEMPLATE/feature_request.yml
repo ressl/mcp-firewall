@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest an improvement to the CLI, dashboard or documentation.
+body:
+- type: markdown
+  attributes:
+    value: This issue is public. English and German are welcome. Use fictional examples. Omit private messages, credentials, configuration
+      files and logs. For a confidential report, follow the [security policy](https://github.com/ressl/mcp-firewall/security/policy).
+- type: textarea
+  id: goal
+  attributes:
+    label: What would you like to do?
+    description: Which task in the CLI, dashboard or documentation would you like to improve?
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: What would a good result look like?
+    description: Describe the change you would notice in your workflow.
+  validations:
+    required: true
+- type: textarea
+  id: current
+  attributes:
+    label: How do you handle it today?
+    description: Describe any workaround or limitation.

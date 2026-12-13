@@ -1,0 +1,26 @@
+name: Accessibility barrier
+description: Describe a barrier in the interface or documentation.
+body:
+- type: markdown
+  attributes:
+    value: This is public. Please omit personal details and medical information. No screenshots are needed. You can also [report a barrier
+      privately](https://github.com/ressl/mcp-firewall/blob/main/ACCESSIBILITY.md).
+- type: textarea
+  id: task
+  attributes:
+    label: Where did you run into a barrier?
+    description: Describe the task and the view, control or document involved.
+  validations:
+    required: true
+- type: textarea
+  id: barrier
+  attributes:
+    label: What made the task difficult?
+    description: Describe what happened and what would help.
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: Environment
+    description: Browser, platform, zoom level or assistive technology, if you want to share it.
