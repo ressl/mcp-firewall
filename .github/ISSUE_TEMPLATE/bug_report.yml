@@ -1,0 +1,33 @@
+name: Bug report
+description: Describe a problem with the CLI, dashboard or documentation.
+body:
+- type: markdown
+  attributes:
+    value: This issue is public. English and German are welcome. Use fictional examples. Omit private messages, credentials, configuration
+      files and logs. For a confidential report, follow the [security policy](https://github.com/ressl/mcp-firewall/security/policy).
+- type: input
+  id: version
+  attributes:
+    label: Versions and environment
+    description: Give the release or commit, platform and the affected interface.
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: What happened?
+    description: Describe the unexpected behavior and what you expected instead.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can someone check it?
+    description: List the steps using a small, fictional example. Skip any step that would require sharing private material.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Other observations
+    description: When did this last work? Include a short redacted message if it helps.
