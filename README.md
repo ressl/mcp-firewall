@@ -17,6 +17,12 @@ and test it with disposable data before relying on it.
 
 [Agent guide](https://github.com/ressl/mcp-firewall/blob/main/AGENTS.md) · [Documentation index](https://ressl.github.io/mcp-firewall/llms.txt)
 
+**Alpha** · [Changelog](CHANGELOG.md) · [Releases](https://github.com/ressl/mcp-firewall/releases) · [Checks](https://github.com/ressl/mcp-firewall/actions/workflows/project.yml)
+
+## Follow one approval decision
+
+Start with the [policy examples](docs/policies.md). Pick a fictional request that requires human approval and follow the decision path in [the architecture guide](ARCHITECTURE.md). Check what the record says about the decision before assuming the tool ran.
+
 ## Quick Start
 
 The [v0.2.0a1 release](https://github.com/ressl/mcp-firewall/releases/tag/v0.2.0a1)
