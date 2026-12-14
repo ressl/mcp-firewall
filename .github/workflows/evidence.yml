@@ -1,0 +1,17 @@
+name: Release verification
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    permissions:
+      contents: write
+      attestations: write
+      id-token: write
+    uses: ressl/.github/.github/workflows/release-evidence.yml@9b3abcb83ca5d36ce42f20208f8bea1dc4857e49

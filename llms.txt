@@ -13,3 +13,17 @@
 - [Accessibility](https://raw.githubusercontent.com/ressl/mcp-firewall/main/ACCESSIBILITY.md): Current limitations and how to report a barrier.
 - [Security policy](https://raw.githubusercontent.com/ressl/mcp-firewall/main/SECURITY.md): How to report a concern privately.
 - [Licence](https://raw.githubusercontent.com/ressl/mcp-firewall/main/LICENSE): Licence text for this project.
+## More documentation
+
+- [Changelog](https://raw.githubusercontent.com/ressl/mcp-firewall/main/CHANGELOG.md)
+- [Code Review — August 2026](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/code-review-2026-08.md)
+- [Code review — 9 September 2026](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/code-review-2026-09.md)
+- [Compliance Guide](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/compliance.md)
+- [Local dashboard approvals](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/desktop-approvals.md)
+- [Getting Started](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/getting-started.md)
+- [Integration events, schema version 1](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/integration-events.md)
+- [SDK migration: integration update (unreleased)](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/sdk-migration.md)
+- [September review implementation](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/security-fixes-2026-09.md)
+- [Threat Feed](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/threat-feed.md)
+- [Use Cases & Real-World Examples](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/use-cases.md)
+- [Scoped workspace snapshots and file rollback](https://raw.githubusercontent.com/ressl/mcp-firewall/main/docs/workspace-rollback.md)

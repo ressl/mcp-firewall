@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add a walkthrough, documentation checks and an automatically refreshed index for agents.
+- Prepare signed checksums and a software inventory for future releases.
+
 ## 0.2.0a1 — 2026-09-09
 
 First GitHub prerelease of the reviewed firewall and AgentReins integration.
